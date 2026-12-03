@@ -3,11 +3,11 @@
 <package format="3">
   <name>mypkg</name>
   <version>0.0.0</version>
-  <description>Package for practice</description>
-  <maintainer email="s25c1059wk@chibatech.ac.jp">some</maintainer>
+  <description>a package for practice</description>
+  <maintainer email="s25c1059wk-hue@example.com">someya</maintainer>
   <license>BSD-3-Clause</license>
+
   <exec_depend>rclpy</exec_depend>
-  <exec_depend>std_msgs</exec_depend>
   <exec_depend>launch_ros</exec_depend>
   <exec_depend>person_msgs</exec_depend>
 

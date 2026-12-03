@@ -16,15 +16,11 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='some',
-    maintainer_email='s25c1059wk@chibatech.ac.jp',
-    description='Package for practice description',
+    maintainer='someya',
+    maintainer_email='s25c1059wk-hue',
+    description='a package for practice',
     license='BSD-3-Clause',
-    extras_require={
-        'test': [
-            'pytest',
-        ],
-    },
+    tests_require=['pytest'],
     entry_points={
         'console_scripts': [
             'talker = mypkg.talker:main',
